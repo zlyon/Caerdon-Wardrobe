@@ -1,0 +1,17 @@
+name: Probe NCC
+on:
+  workflow_dispatch:
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm i -g @newbeebox/newbeebox-creator-center-cli@latest
+      - name: Repush 7.1.0-zhCN
+        env:
+          NCC_TOKEN: ${{ secrets.NCC_TOKEN }}
+        run: |
+          ncc wow addons push --version 7.1.0-zhCN --changelog @CHANGELOG.md --game-versions auto -o json

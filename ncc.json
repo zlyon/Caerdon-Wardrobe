@@ -10,6 +10,7 @@
   "changelog_file": "",
   "ignore": [
     "*.psd",
-    "node_modules/**"
+    "node_modules/**",
+    "zhCN-dev/**"
   ]
 }
