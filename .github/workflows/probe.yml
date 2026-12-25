@@ -1,0 +1,16 @@
+name: Probe NCC
+on:
+  workflow_dispatch:
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm i -g @newbeebox/newbeebox-creator-center-cli@latest
+      - name: Versions
+        env:
+          NCC_TOKEN: ${{ secrets.NCC_TOKEN }}
+        run: |
+          ncc wow addons versions --id 42455 -o json
