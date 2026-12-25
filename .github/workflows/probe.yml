@@ -9,10 +9,15 @@ jobs:
         with:
           node-version: 20
       - run: npm i -g @newbeebox/newbeebox-creator-center-cli@latest
-      - name: List addons
+      - name: Info and versions
         env:
           NCC_TOKEN: ${{ secrets.NCC_TOKEN }}
         run: |
-          ncc whoami -o json
-          ncc wow addons list --keyword Caerdon --pagesize 100 -o json
-          ncc wow addons list --pagesize 100 -o json
+          ncc wow addons info 42455 -o json
+          ncc wow addons versions --id 42455 --pagesize 5 -o json
+          mkdir -p /tmp/cw_init
+          ncc wow addons init /tmp/cw_init --id 42455 -o json || true
+          echo "=== NCC.JSON ==="
+          cat /tmp/cw_init/ncc.json || true
+          echo "=== FILES ==="
+          ls -la /tmp/cw_init | head -40
