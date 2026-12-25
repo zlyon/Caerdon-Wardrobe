@@ -1,6 +1,6 @@
 # Caerdon Wardrobe 7.1.0-zhCN
 
-同步上游 v7.1.0 并增量汉化，适配《魔兽世界：泰坦时光服》（1.60.1），同时保留正式服支持。设置输入 `/caerdon`。
+同步上游 v7.1.0，在完整简体中文汉化基础上补译新增文案并校对，适配《魔兽世界：泰坦时光服》（1.60.1）。设置输入 `/caerdon`。
 
 ## 上游 7.1.0 更新内容
 
@@ -30,9 +30,16 @@
 ### 其他修复
 - 调试窗口（`/cdebug`）查看宠物时不再报错。
 
-## 本次汉化增量
+## 本次汉化同步
 
-- 以 `7.0.1-zhCN` 为基线三方合并上游 v7.1.0：17 个文件改动、2 个新文件（`CaerdonBestUpgrades.lua`、`CaerdonClassReagents.lua`），0 冲突，完整保留全部 `T()` 包装。
-- 词典 `ZH` 591 → 609 条（新增 18 条：武器技能练级、最佳升级、职业材料/锁箱等设置文案），`L` 213 → 221 条（新增 8 条：`(PvP)`、`(dual)`、`(other hand empty)`、`(vs both)`、`Already picked`、`Better in your bags`、`Better in your bank`、`The mailbox stayed busy.`）。
+- 在已汉化的 `7.0.1-zhCN` 基础上维护全量词典并合入上游 v7.1.0：17 个文件改动、2 个新文件（`CaerdonBestUpgrades.lua`、`CaerdonClassReagents.lua`），0 冲突，完整保留全部 `T()` 包装。
+- 完整词典 `ZH` 591 → 611 条（新增 20 条：武器技能练级、最佳升级、职业材料/锁箱等设置文案与 2 处弹窗），`L` 213 → 224 条（新增 11 条：`(PvP)`、`(dual)`、`(other hand empty)`、`(vs both)`、`Already picked`、`Better in your bags`、`Better in your bank`、`The mailbox stayed busy.` 及补齐的 3 条物品规则页文案）。
 - 两处含动态技能名/角色名的拼接句改为 `string.format(T("整句 %s"), ...)`，使中文语序正确；其余静态文案直接进 `ZH` 表，经 `ConfigPanel` 的 `T()` 查表生效。
 - 校验：354 个 Lua 文件语法检查 0 失败，`T()` 键覆盖 0 缺失，`check_zh.py` 遗漏数与 7.0.1 持平（仅余颜色码、正则、专有名词和调试串）。
+
+## 本次校对修订
+
+- 修复 3 条物品规则页文案（`Amount: %s`「数量」、`Set it back to the default`「恢复默认」、`%s is off your list`「已从你的列表移除」）此前只写在 `ZH` 表、代码却以 `L[...]` 直接查表导致显示英文的问题，现已写入 `L` 表。
+- 接入并翻译 2 处弹窗：复制物品链接弹窗（`Item Link String` → 「物品链接字符串」）、Legion Remix Helper 商人过滤冲突警告（整段中文译文，「确定」按钮跟随游戏本地化）。
+- 校正 5 条译文：`Already picked` → 「练习锁已开过」、`(vs both)` → 「（对比双持）」、`No bigger than your bags` → 「不比你的背包大」、`Not in combat.` → 「战斗中无法进行。」、`Neutral Balance` → 「中性平衡」。
+- 验证：Lua 语法检查通过，全部 `T()` 键与 `L[...]` 可见键覆盖无缺失；本地包 1238 个文件、顶层仅 `CaerdonWardrobe/`。

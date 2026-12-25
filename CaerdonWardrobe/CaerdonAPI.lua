@@ -1,3 +1,6 @@
+local ADDON_NAME, NS = ...
+local T = NS and NS.T or function(value) return value end
+
 local CaerdonAPIMixin = {}
 CaerdonAPI = {}
 
@@ -1045,7 +1048,7 @@ function CaerdonAPIMixin:OnTooltipItem(tooltip, tooltipData)
 end
 
 StaticPopupDialogs.CopyLinkPopup = {
-    text = "Item Link String",
+    text = T("Item Link String"),
 	button1 = OKAY,
     OnAccept = function(self)
         local linkText = self:GetEditBox():GetText()

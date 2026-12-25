@@ -1,3 +1,6 @@
+local ADDON_NAME, NS = ...
+local T = NS and NS.T or function(value) return value end
+
 local MerchantMixin = {}
 
 function MerchantMixin:GetName()
@@ -190,13 +193,13 @@ function MerchantMixin:ShowLegionRemixHelperWarning()
     self.legionRemixHelperWarningShown = true
 
     StaticPopupDialogs["CAERDON_LEGION_REMIX_HELPER_WARNING"] = {
-        text = "CaerdonWardrobe has detected that Legion Remix Helper's merchant filtering is enabled.\n\n" ..
+        text = T("CaerdonWardrobe has detected that Legion Remix Helper's merchant filtering is enabled.\n\n" ..
             "We recommend disabling Legion Remix Helper's 'Hide Collected Items' setting and using CaerdonWardrobe's " ..
             "'Gray out collected/known items' feature instead, as it has better detection for learnable items.\n\n" ..
             "IMPORTANT: YOU WILL MISS ITEMS THAT ARE NOT IN YOUR COLLECTION WITH LEGION REMIX HELPER'S FILTERING.\n\n" ..
             "CaerdonWardrobe's filtering has been disabled to avoid conflicts.\n\n" ..
-            "You can suppress this warning in CaerdonWardrobe's Merchant settings.",
-        button1 = "OK",
+            "You can suppress this warning in CaerdonWardrobe's Merchant settings."),
+        button1 = OKAY or "OK",
         timeout = 0,
         whileDead = true,
         hideOnEscape = true,
