@@ -1,0 +1,562 @@
+[
+[
+"config/ConfigPanel.lua",
+492,
+"\"%s\" is off."
+],
+[
+"config/ConfigPanel.lua",
+636,
+" |cffffd100(?)|r"
+],
+[
+"config/Icons.lua",
+161,
+" Until you click it, it follows the gear sets you assign and the scales you have Pawn show."
+],
+[
+"config/Icons.lua",
+165,
+"%s by your choice."
+],
+[
+"config/Icons.lua",
+167,
+"On because a gear set is assigned to %s.%s"
+],
+[
+"config/Icons.lua",
+169,
+"On because Pawn is set to show the %s scale.%s"
+],
+[
+"config/Icons.lua",
+171,
+"Off because no gear set is assigned to %s and Pawn is not set to show its scale.%s"
+],
+[
+"config/Icons.lua",
+174,
+"Off because no gear set is assigned to %s.%s"
+],
+[
+"config/Icons.lua",
+176,
+"Show upgrades for %s while you play another specialization.\n\n%s\n\nKept for this character only."
+],
+[
+"config/Icons.lua",
+180,
+"Show upgrades for this gear set while you wear another, with the arrow for another spec or gear set.\n\nKept for this character only."
+],
+[
+"config/Icons.lua",
+183,
+"While you wear this gear set, upgrades are scored on this scale, whether Pawn shows it or not. While you wear another, an upgrade for this set gets the arrow for another spec or gear set (with the set ticked, and \"Also for gear I am not wearing\" on).\n\nKept for this character only."
+],
+[
+"config/Icons.lua",
+190,
+"By its name (%s)"
+],
+[
+"config/Icons.lua",
+192,
+"This gear set is named as the talent tree %s is and no scale was chosen for it, so it is scored on the scale Pawn has for %s.\n\nChoose a scale below to score it on another."
+],
+[
+"config/Icons.lua",
+194,
+"This gear set is named as the specialization %s is and no scale was chosen for it, so it is scored on the scale Pawn has for %s. Assigning a gear set to that specialization in the character window comes first.\n\nChoose a scale below to score it on another."
+],
+[
+"config/Icons.lua",
+197,
+"By its specialization (%s)"
+],
+[
+"config/Icons.lua",
+198,
+"This gear set is assigned to %s in the character window, so it is scored on the scale Pawn has for %s."
+],
+[
+"config/Icons.lua",
+201,
+"This gear set is not scored on its own. While you wear it, your gear is scored for the talent tree you have the most points in."
+],
+[
+"config/Icons.lua",
+203,
+"This gear set is not scored on its own. While you wear it, your gear is scored for the specialization you are playing."
+],
+[
+"config/Icons.lua",
+210,
+"A scale is for one gear set, or for two where one of them is marked PvP, and "
+],
+[
+"config/Icons.lua",
+213,
+"A scale is for one gear set, or for two where one of them is marked PvP, and %s is scored on this one as the set assigned to %s in the character window. Choose another scale for %s first, or take the specialization from it there."
+],
+[
+"config/Icons.lua",
+215,
+"A scale is for one gear set, or for two where one of them is marked PvP, and %s is scored on this one. Choose another scale for %s first."
+],
+[
+"config/Icons.lua",
+220,
+"%s is scored on this scale too. One of the two is marked PvP and scored at PvP levels, the other at the levels its pieces have in the open world, so the same weights serve both.\n\n%s"
+],
+[
+"config/Icons.lua",
+269,
+"%s (no longer in Pawn)"
+],
+[
+"config/Icons.lua",
+277,
+"No gear set: what you wear, on %s"
+],
+[
+"config/Icons.lua",
+286,
+"%s has no gear sets. One you save in the character window can be scored on a Pawn scale of its own here."
+],
+[
+"config/Icons.lua",
+288,
+"This character has no gear sets. One you save in the character window can be scored on a Pawn scale of its own here."
+],
+[
+"config/Icons.lua",
+297,
+"%s's gear sets and specs (kept per character). Ticked: its upgrades show while you wear something else."
+],
+[
+"config/Icons.lua",
+297,
+"This character's gear sets and specs (kept per character). Ticked: its upgrades show while you wear something else."
+],
+[
+"config/Icons.lua",
+299,
+"%s's gear sets (kept per character). Ticked: its upgrades show while you wear something else."
+],
+[
+"config/Icons.lua",
+299,
+"This character's gear sets (kept per character). Ticked: its upgrades show while you wear something else."
+],
+[
+"config/Icons.lua",
+301,
+"%s's specs (kept per character). Ticked: its upgrades show while you wear something else."
+],
+[
+"config/Icons.lua",
+301,
+"This character's specs (kept per character). Ticked: its upgrades show while you wear something else."
+],
+[
+"config/Icons.lua",
+304,
+" The scale is what a gear set is scored on."
+],
+[
+"config/Icons.lua",
+306,
+" A gear set you save in the character window gets a row here, and can be scored on a Pawn scale of its own."
+],
+[
+"config/Icons.lua",
+317,
+"%s (used by %s)"
+],
+[
+"config/Icons.lua",
+320,
+"%s (also used by %s)"
+],
+[
+"config/Icons.lua",
+400,
+"You already have this appearance, but not from this item: learning it adds the item as one more source of the look. Shown where \"Also items that share a look I already have\" below is on.\n\nAn ensemble with only a few pieces for this toon has this form too, whatever that option says."
+],
+[
+"config/Icons.lua",
+485,
+" and "
+],
+[
+"config/Icons.lua",
+488,
+"Something to learn for your collection, but not by this toon: what is left to learn needs another class, race or faction, so it takes another of your toons.\n\nShown on %s, in place of this block's icon.%s\n\nAn ensemble has it wherever it is, once every look left in it is out of this toon's reach."
+],
+[
+"config/Icons.lua",
+489,
+" In the dungeon journal also on a piece that binds when picked up: this toon could loot it, but neither learn its look nor hand it on."
+],
+[
+"config/Icons.lua",
+490,
+"One of your toons already has this look from another item. This piece would add one more source of it, but not through this toon: learning it from this piece needs another class, race or faction, so it takes another of your toons.\n\nShown on %s, where a piece whose look is new to you has \"Not from here\"."
+],
+[
+"config/Icons.lua",
+494,
+"A look this toon can learn, on a piece that is not for its loot specialization: in a dungeon or a raid it drops for you only with your loot spec set to one the piece is for.\n\nShown in the dungeon journal%s, in place of \"Learnable by this toon\"."
+],
+[
+"config/Icons.lua",
+495,
+" and in crafting orders"
+],
+[
+"config/Icons.lua",
+497,
+"One of your toons already has this look from another item, and this toon can learn it from this piece as one more source. The piece is not for this toon's loot specialization: in a dungeon or a raid it drops for you only with your loot spec set to one the piece is for.\n\nShown in the dungeon journal%s, where \"Also items that share a look I already have\" under \"Learnable by this toon\" is on."
+],
+[
+"config/Icons.lua",
+524,
+"Shown in the windows chosen above for \"Learning for another toon\".\n\nWhat the other toon must have done first: for a recipe or an ingredient, opened its profession window once, so that its recipes are recorded. For a spell book or a rune, been played once since any of your toons first came across the item. For a quest item of a faction this toon has set to Inactive, been played once since its reputation is recorded."
+],
+[
+"config/Icons.lua",
+530,
+"Opens a list of the items in your bags that this icon is for whenever you open a mailbox, whether or not the icon is shown on them, each under the toon it goes to.\n\nA click mails them, up to 12 to a mail, each mail for the game's postage. Only to a toon the game lists among your characters, or one that was played with the addon in the last 30 days; a toon whose mail fails gets nothing more until you open the mailbox again.\n\nWhere several toons have a use for something, it goes to the one named first in its tooltip, and its row has a menu to pick another. \"Keep\" on a row puts the item on your Items page, and it is never marked to mail again.\n\nWith this off, /caerdon mail opens the list at a mailbox."
+],
+[
+"config/Icons.lua",
+531,
+"Mails the items in your bags that this icon is for as you open a mailbox, with no click: everything the list's \"Send all\" would send then, once on each visit. What reaches your bags later in the visit waits for a click or the next mailbox.\n\nOnly to a toon the game lists among your characters. A toon whose automatic mail fails gets none again until you log out or reload; the list's button for it still works. Not where the postage of all of it would come to more than 5% of the toon's money: a toon with little money keeps it, and its list waits for a click.\n\nWith the list above on, it shows what went to whom. With it off, a chat line says what was mailed. A mail cannot be taken back: \"Keep\" an item on the list, or give it a rule on the Items page, before you switch this on."
+],
+[
+"config/Icons.lua",
+644,
+"Adds a row to the tooltip of an item your quests take: how many you have in your bags and bank of how many the quests take in all, green once you have enough. Only where every one of those quests says how many it takes.\n\nWith the list of quests on and a single quest, that quest's row has the count and no row is added."
+],
+[
+"config/Icons.lua",
+648,
+"A Waylaid Crate has this icon, and once you own a whole bundle of the goods that fill it the \"Learnable by this toon\" star with this icon small on it: fill it and hand it in.\n\nOf the bundles on its list one is kept for it: a bundle you have whole, the cheapest at auction where you have several, or else the one that costs least to finish. The piles that make that bundle up have this icon; the rest of your cloth, ore and herbs is judged as before. Several crates each keep a bundle of their own. Bags and bank are counted, the mailbox is not.\n\nThe tooltip of a crate lists its bundles with what you have of each, and the tooltip of the goods says which crate they are kept for (with the list of quests in the tooltip on)."
+],
+[
+"config/Icons.lua",
+656,
+"A faction you have moved to Inactive in the game's reputation window counts as one this character is not working on. A quest that is only a way to gain that faction's reputation (one offered up to a standing, or one you can do again for it) then gives its items no quest icon%s. A quest item that no other quest is left for is then marked to sell, or to mail where another of your toons is still working on that faction. Quests you do once and quests in your log are not affected. Make the faction active again to have the icons back."
+],
+[
+"config/Icons.lua",
+657,
+", and Waylaid Crates and their goods have none while the faction you hand the crates in for is inactive"
+],
+[
+"config/Icons.lua",
+708,
+", and with Daylight UI's on so are the prices in a Waylaid Crate's rows"
+],
+[
+"config/Icons.lua",
+711,
+"%s are adding price lines to item tooltips already, so the rows of the option above are left out%s. To have the ones here instead, switch off %s."
+],
+[
+"config/Icons.lua",
+713,
+"%s is adding price lines to item tooltips already, so the rows of the option above are left out%s. To have the ones here instead, switch off %s."
+],
+[
+"config/Icons.lua",
+715,
+"Adds two rows at the bottom of every item's tooltip, each with its icon: what the pile goes for at auction, by the same prices this icon goes by, and what a vendor pays for it. A bound item has the vendor's alone. An item with this icon has the icon's own row for the auction price.\n\nBoth are for the whole pile; hold Shift for the price of one. The vendor row takes the place of the game's own sell price line.\n\nOff unless you switch it on: Auctionator and Daylight UI add price lines of their own. While theirs are on these rows are left out, and this option cannot be changed."
+],
+[
+"config/Icons.lua",
+735,
+"Opens a list of the items in your bags that this icon is for whenever you open a vendor's window, whether or not the icon is shown on them. Only this icon: nothing that is worth auctioning, and no quest item.\n\nA click sells up to 12 of them, as many as the vendor's buyback holds, so a sale can be taken back there. \"Keep\" on a row puts the item on your Items page, and it is never marked to sell again.\n\nWith this off, /caerdon sell opens the list at a vendor."
+],
+[
+"config/Icons.lua",
+736,
+"Sells the items in your bags that this icon is for as you open a vendor's window, with no click: 12 at the most on each visit, as many as the vendor's buyback holds, so each can be bought back.\n\nWith the list above on, it shows what was sold, each with a button that buys it back. With it off, a chat line says what was sold, and the items are on the vendor's buyback tab.\n\nAn item you buy back is not sold automatically again until you log out or reload, and you are asked once whether to keep it from now on."
+],
+[
+"config/Icons.lua",
+776,
+"Shows the sellable icon on a crafting material that none of your toons on this realm keeps for a recipe: no recipe of this toon's takes it, and no recipe that another toon keeps materials for does. Which recipes a toon keeps materials for is chosen per profession on the Toons page.\n\nOnly once the recipes of every profession of every toon are known here, so a material is not marked because a profession was never looked at. Until then this option's row says how many professions it waits for, and this text names them at its end. For each of them, open the profession's window on that toon once with no filter on its list, or choose \"Nothing\" for it on the Toons page.\n\nNever on an item with a use of its own, one a quest takes, one a recipe can take as an optional reagent, or food kept for a hunter's pet. The addon knows recipes and quests, and nothing else a material may be good for: an item you want to keep all the same gets a rule on the Items page."
+],
+[
+"config/Icons.lua",
+782,
+"%s\n\n|cffff8040Not in effect yet.|r It waits for the recipes of %s."
+],
+[
+"config/Icons.lua",
+852,
+"A housing item you already own and can still hold more of. One you do not own yet has \"Learnable by this toon\".\n\nIn the Classic theme it is the item's own picture from the housing catalogue."
+],
+[
+"config/Toons.lua",
+43,
+"While the profession can still gain skill: every recipe that would give a point, learned or not. A toon that has yet to train its next rank counts as still leveling."
+],
+[
+"config/Toons.lua",
+46,
+"\n\nAlways kept as well: its favorites, and what a recipe it knows needs to make an ingredient of a kept one (the bolt keeps the cloth)."
+],
+[
+"config/Toons.lua",
+47,
+"\n\nAlso kept: what a recipe it knows needs to make an ingredient of a kept one (the bolt keeps the cloth)."
+],
+[
+"config/Toons.lua",
+50,
+"\n\nAt its highest rank, where no recipe gives one: the recipes it knows that are not gray."
+],
+[
+"config/Toons.lua",
+51,
+"\n\nAt its highest rank, where no recipe gives one: only its favorites. "
+],
+[
+"config/Toons.lua",
+55,
+"For a profession the toon is not working on. It counts for nothing, on the toon itself and for your other toons: no ingredient is kept or mailed for it, and a recipe it could learn has no star. Such a recipe gets the mail icon where another of your toons can learn it, the sell or auction icon where none can."
+],
+[
+"config/Toons.lua",
+73,
+"Default: %s"
+],
+[
+"config/Toons.lua",
+107,
+"Favorites: %s"
+],
+[
+"config/Toons.lua",
+111,
+"Open the %s window once to read its recipes and favorites."
+],
+[
+"config/Toons.lua",
+113,
+"Open its %s window once on %s to read its recipes and favorites."
+],
+[
+"config/Toons.lua",
+117,
+"No favorites yet: right-click a recipe in the %s window and choose Set Favorite."
+],
+[
+"config/Toons.lua",
+119,
+"No favorites yet: right-click a recipe in %s's %s window and choose Set Favorite."
+],
+[
+"config/Toons.lua",
+125,
+"For a toon you deleted or no longer play. Removes everything this addon has saved about %s on this realm, so nothing is marked to be mailed to it.\n\nIf you play it again it is recorded anew, with nothing chosen for its professions."
+],
+[
+"config/Toons.lua",
+137,
+"On the toon you are playing, an ingredient it keeps for a recipe has the icon of the profession it is kept for, where it would otherwise have no icon.\n\nWhere recipes of more than one profession take it, the profession with the most. A quest's icon comes first, and so does the auction icon where you have that on every trade good."
+],
+[
+"config/Toons.lua",
+146,
+"Every profession follows this until you choose something for it in the list. Changing it changes all of those at once, on every toon.\n\nPoint at a choice to see what it keeps."
+],
+[
+"config/Toons.lua",
+163,
+"%s  (this toon)"
+],
+[
+"config/Toons.lua",
+201,
+"Forget everything Caerdon Wardrobe has saved about %s on this realm?\n\nIf you play the toon again it is recorded anew."
+],
+[
+"config/Items.lua",
+84,
+"%s (another realm)"
+],
+[
+"config/Items.lua",
+86,
+"%s (not a toon here)"
+],
+[
+"config/Items.lua",
+121,
+" (this toon)"
+],
+[
+"config/Items.lua",
+126,
+"%s keeps it. Your other toons on this realm get the mail icon on it, whatever else it would show. A bound copy is left as it is."
+],
+[
+"config/Items.lua",
+160,
+"The largest piles in your bags that hold %s stay with you. %s Each toon counts its own bags, not the bank."
+],
+[
+"config/Items.lua",
+735,
+"Items you drop here are listed here, to say what happens with each.\nYour whole list is in the settings."
+],
+[
+"CaerdonSellWindow.lua",
+180,
+"Caerdon Wardrobe: Sell"
+],
+[
+"CaerdonSellWindow.lua",
+222,
+"Opens the settings at the sell icon's rules: which items get the icon is what this list sells."
+],
+[
+"CaerdonSellWindow.lua",
+293,
+"Never marked to sell or to mail again, on any toon. It goes on your list of item rules (Items, in the settings)."
+],
+[
+"CaerdonSellWindow.lua",
+295,
+"Gives the item the rule it had before, or none."
+],
+[
+"CaerdonSellWindow.lua",
+309,
+"Ends the batch after the sale that is under way."
+],
+[
+"CaerdonSellWindow.lua",
+313,
+" The dimmed rows wait for the next batch."
+],
+[
+"CaerdonSellWindow.lua",
+373,
+"Buys the pile back from this vendor for what it was sold for. The buyback is full: the next sale pushes this pile out of it, and then it cannot be bought back."
+],
+[
+"CaerdonSellWindow.lua",
+375,
+"Buys the pile back from this vendor for what it was sold for."
+],
+[
+"CaerdonSellWindow.lua",
+377,
+"Never marked to sell or to mail again, on any toon. It goes on your list of item rules (Items, in the settings), where this can be changed."
+],
+[
+"CaerdonMailWindow.lua",
+85,
+"The game lists characters of yours by this first name, and this toon is not among them. It may have been deleted or renamed: forget it on the Toons page of the settings, or log it in once."
+],
+[
+"CaerdonMailWindow.lua",
+88,
+"The game does not list this toon among your characters, and it was not played with the addon lately. Nothing is mailed to a name that may be a stranger's by now: log the toon in once, or forget it on the Toons page of the settings."
+],
+[
+"CaerdonMailWindow.lua",
+91,
+"The addon knows this toon by its first name alone, which the game does not take as a mail's recipient. Log the toon in once, so that both of its names are known."
+],
+[
+"CaerdonMailWindow.lua",
+250,
+"Caerdon Wardrobe: Mail"
+],
+[
+"CaerdonMailWindow.lua",
+277,
+"From your next visit to a mailbox on, the list is mailed as the mailbox opens, with no click: what \"Send all\" would send then, once a visit."
+],
+[
+"CaerdonMailWindow.lua",
+278,
+"Only to a toon the game lists among your characters. A toon whose automatic mail fails gets none again until you log out or reload; its \"Send\" button still works."
+],
+[
+"CaerdonMailWindow.lua",
+279,
+"Not where the postage would come to more than 5% of this toon's money: then the list waits for a click."
+],
+[
+"CaerdonMailWindow.lua",
+293,
+"Opens the settings at the mail icon's rules: which items get the icon is what this list sends."
+],
+[
+"CaerdonMailWindow.lua",
+365,
+"Ends the mailing after the mail that is under way."
+],
+[
+"CaerdonMailWindow.lua",
+455,
+"The game lists no character of yours by this name; the addon saw the toon played lately, and mails to the name its records have. An automatic mailing leaves this toon to its button."
+],
+[
+"CaerdonIconThemes.lua",
+39,
+"The game's own art, as this addon has always drawn it."
+],
+[
+"CaerdonIconThemes.lua",
+41,
+"A plate in the icon's colour with the picture on it in white. The plate's shape says what kind of thing it is about: a circle is something to learn, a shield is gear, a scroll a quest, a square something to do with the item."
+],
+[
+"CaerdonIconThemes.lua",
+43,
+"The picture itself in the icon's colour, cut out with a white edge."
+],
+[
+"CaerdonIconThemes.lua",
+45,
+"A dark stone with the picture lit in the icon's colour, the stone shaped as Emblem's plates are. The quietest of them on a busy item."
+],
+[
+"CaerdonIconThemes.lua",
+47,
+"The picture's outline as a tube of light, with its glow."
+],
+[
+"CaerdonIconThemes.lua",
+49,
+"Drawn by hand on a scrap of paper: a line of ink, and the colour washed in with a brush."
+],
+[
+"CaerdonIconThemes.lua",
+51,
+"A coin struck in metal of the icon's colour, the picture standing up from it. The coin is shaped as Emblem's plates are."
+],
+[
+"CaerdonIconThemes.lua",
+53,
+"The picture swollen and wet like a sweet, with a hard shine."
+],
+[
+"CaerdonIconThemes.lua",
+54,
+"High Contrast"
+],
+[
+"CaerdonIconThemes.lua",
+55,
+"The picture in white on a black plate, flat, with a bright rim: the strongest light against dark, on any item. The plate is shaped as Emblem's are, and nothing is told by colour alone."
+]
+]
