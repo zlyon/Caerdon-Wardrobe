@@ -1,0 +1,21 @@
+name: Probe NCC
+on:
+  workflow_dispatch:
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm i -g @newbeebox/newbeebox-creator-center-cli@latest
+      - name: Probe
+        env:
+          NCC_TOKEN: ${{ secrets.NCC_TOKEN }}
+        run: |
+          ncc wow addons versions --id 42455 -o json
+          for p in /mod_file/delete /mod_file/del /mod_file/remove /mod_file/delete_file /mod_file/delete_mod_file /mod/del_file; do
+            echo "PROBE $p"
+            curl -s -w "\nHTTP %{http_code}\n" -X POST "https://api.newbeebox.com/creator/cli/v1$p" \
+              -H "Authorization: Bearer $NCC_TOKEN" -H "Content-Type: application/json" -d '{}'
+          done
