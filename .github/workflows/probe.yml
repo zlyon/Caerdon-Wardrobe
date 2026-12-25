@@ -5,15 +5,21 @@ jobs:
   probe:
     runs-on: ubuntu-24.04
     steps:
-      - name: Probe next api
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm i -g @newbeebox/newbeebox-creator-center-cli@latest
+      - name: Probe auth
         env:
           NCC_TOKEN: ${{ secrets.NCC_TOKEN }}
         run: |
-          echo "PROBE getVersionPage (next)"
+          echo "PROBE token header"
           curl -s -w "\nHTTP %{http_code}\n" -X POST "https://api.next.newbeebox.com/gameserver/ModPublish/getVersionPage" \
-            -H "Authorization: Bearer $NCC_TOKEN" -H "appId: 6" -H "Accept-Language: zh-CN" \
+            -H "token: $NCC_TOKEN" -H "appId: 6" -H "Accept-Language: zh-CN" \
             -H "Content-Type: application/json" -d '{"modId":42455,"pageNum":1,"pageSize":5}'
-          echo "PROBE deleteModVersion (next, empty body)"
-          curl -s -w "\nHTTP %{http_code}\n" -X POST "https://api.next.newbeebox.com/gameserver/ModPublish/deleteModVersion" \
-            -H "Authorization: Bearer $NCC_TOKEN" -H "appId: 6" -H "Accept-Language: zh-CN" \
-            -H "Content-Type: application/json" -d '{}'
+          echo "PROBE both headers"
+          curl -s -w "\nHTTP %{http_code}\n" -X POST "https://api.next.newbeebox.com/gameserver/ModPublish/getVersionPage" \
+            -H "Authorization: Bearer $NCC_TOKEN" -H "token: $NCC_TOKEN" -H "appId: 6" \
+            -H "Content-Type: application/json" -d '{"modId":42455,"pageNum":1,"pageSize":5}'
+          echo "WHOAMI"
+          ncc whoami -o json
