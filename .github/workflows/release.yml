@@ -42,8 +42,8 @@ jobs:
             echo "NewBeeBox ${VER} already exists, skip"
             exit 0
           fi
-          # 适配版本走 --game-versions auto：读上游 toc 的 ## Interface: ..., 16001 -> 1.60.1
-          ncc wow addons push --version "${VER}" --changelog @CHANGELOG.md --game-versions auto -o json
+          # 只适配泰坦时光服（1.60.1）；auto 会把上游 toc 的 9 个正式服 Interface 一并传上去
+          ncc wow addons push --version "${VER}" --changelog @CHANGELOG.md --game-versions 1.60.1 -o json
 
       - name: Create GitHub Release
         env:

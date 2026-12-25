@@ -1,0 +1,18 @@
+name: Probe NCC
+on:
+  workflow_dispatch:
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm i -g @newbeebox/newbeebox-creator-center-cli@latest
+      - name: Status
+        env:
+          NCC_TOKEN: ${{ secrets.NCC_TOKEN }}
+        run: |
+          ncc wow addons versions --id 42455 -o json | python3 -c "import sys,json; d=json.load(sys.stdin); print([(x['file_id'],x['version_name'],x['game_versions']) for x in d['list']])"
+          ncc wow addons push . --version 7.1.0-zhCN --changelog @CHANGELOG.md --game-versions 1.60.1 --dry-run -o json
